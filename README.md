@@ -39,3 +39,11 @@ https://satyammalik2005.github.io/DeveloperPortfolio
 ## Academic integrity and evidence
 
 System outputs and API JSON are collected from the working environment. Screenshots should be captured from the actual GitHub, LinkedIn, and terminal sessions; no simulated profile screenshots are included.
+
+## Screenshot evidence
+
+- [Backup script demonstration](Screenshots/backup_demo.png)
+- [GitHub profile capture](Screenshots/github_profile.png)
+- [LinkedIn profile capture](Screenshots/linkedin_profile.png)
+
+These are genuine captures from the workstation. Refresh the profile captures after completing the remaining profile settings and LinkedIn project entry.
