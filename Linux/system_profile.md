@@ -6,8 +6,8 @@ Collected from Ubuntu on WSL2, 3 December 2026.
 |---|---|
 | CPU model | AMD Ryzen 5 5500U with Radeon Graphics |
 | CPU cores | 6 physical cores (12 logical processors) |
-| RAM | 1.5Gi total; 1.1Gi available at collection |
-| Primary storage | 722.9M WSL2 virtual block device; Windows host storage is SSD |
+| RAM | 1.5Gi total; 1.0Gi available at collection |
+| Primary storage | 1 TB WSL2 virtual root disk (/dev/sdd); Windows host physical storage is SSD |
 | Operating system | Ubuntu 26.04.1 LTS |
 | Kernel | 6.18.58.1-microsoft-standard-WSL2 |
 
