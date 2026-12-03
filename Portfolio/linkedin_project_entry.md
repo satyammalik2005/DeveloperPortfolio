@@ -1,21 +1,23 @@
-# LinkedIn Project Entry — Ready to Add
+# LinkedIn Project Entry
 
-**Project title:** Beginner Developer Ecosystem Portfolio  
-**Associated with:** K.R. Mangalam University  
-**Dates:** December 2026  
+**Project title:** Beginner Developer Ecosystem Portfolio
+**Associated with:** K.R. Mangalam University
+**Project dates:** December 2026
 **Project URL:** https://github.com/satyammalik2005/DeveloperPortfolio
 
 ## Description
 
-A first-semester BCA AI & Data Science capstone demonstrating practical developer foundations through four integrated sections:
+Built a beginner developer portfolio as part of my first-semester BCA Artificial Intelligence & Data Science learning journey. The project brings together practical foundations in Linux, shell scripting, APIs, version control, and technical documentation.
 
-- **Linux and systems:** collected CPU, memory, storage, OS, and kernel information; documented Linux command outputs and binary number conversions.
-- **Bash automation:** created executable scripts for system reporting and timestamped compressed folder backups, including argument and error handling.
-- **GitHub and APIs:** organised a Git repository with conventional commits; fetched public GitHub profile data and JSONPlaceholder posts through REST APIs; saved and inspected JSON using jq.
-- **Professional portfolio:** created a one-page technical resume, semester-wise learning roadmap, and responsive GitHub Pages website.
+- **Linux and systems:** documented system information, command-line outputs, storage and memory details, and binary number conversions.
+- **Bash automation:** developed executable scripts for system reporting and timestamped compressed backups, with input validation and logging.
+- **GitHub and REST APIs:** organised the project using Git, retrieved public GitHub profile data and sample JSONPlaceholder posts, and inspected JSON responses with jq.
+- **Portfolio and documentation:** created a one-page resume, a semester-wise learning roadmap, and a responsive portfolio website published with GitHub Pages.
 
-## Skills to associate
+**Skills:** Linux · Bash · Git · GitHub · REST APIs · JSON · jq · HTML · CSS · Markdown · Technical Documentation
 
-Linux, Bash scripting, Git, GitHub, Python, REST APIs, JSON, jq, HTML, CSS, Markdown.
+**Project links**
+- Repository: https://github.com/satyammalik2005/DeveloperPortfolio
+- Live website: https://satyammalik2005.github.io/DeveloperPortfolio/
 
-**Add this as a Project on LinkedIn** and attach the GitHub repository URL above. This text is prepared for the profile editor; it has not been posted on LinkedIn.
+*This file contains the prepared project description; it does not indicate that the project has already been added to LinkedIn.*

@@ -2,43 +2,46 @@
 
 **Satyam Malik** · BCA Artificial Intelligence & Data Science · K.R. Mangalam University · 2026–2029
 
-This public repository documents my first-semester developer learning journey and capstone evidence across Linux, Bash automation, APIs, Git/GitHub, and career planning.
+A first-semester developer portfolio documenting practical work in Linux, Bash automation, REST APIs, Git/GitHub, and professional development.
+
+## Live portfolio
+
+**Website:** https://satyammalik2005.github.io/DeveloperPortfolio/
+
+**Source repository:** https://github.com/satyammalik2005/DeveloperPortfolio
 
 ## Portfolio sections
 
 | Section | Evidence |
 |---|---|
-| [Q1 — Linux](Linux/system_profile.md) | Workstation profile, Linux command output, binary conversions |
-| [Q2 — Shell Scripts](ShellScripts/) | Executable system report and folder backup automation |
-| [Q3 — API](API/api_summary.md) | GitHub and JSONPlaceholder responses, API explanation |
-| [Q4 — Portfolio](Portfolio/) | Resume and semester-wise learning roadmap |
-| [Screenshots](Screenshots/) | Supporting evidence captured during practical demonstrations |
+| [Q1 — Linux](Linux/system_profile.md) | Workstation profile, Linux command output, and binary conversions |
+| [Q2 — Shell Scripts](ShellScripts/) | Executable system-information and timestamped backup scripts |
+| [Q3 — API](API/api_summary.md) | GitHub and JSONPlaceholder API responses, JSON inspection, and API concepts |
+| [Q4 — Portfolio](Portfolio/) | One-page resume, semester-wise learning roadmap, and LinkedIn project description |
+| [Screenshots](Screenshots/) | Supporting evidence captured from the workstation and profile pages |
 
 ## Run the scripts
 
-    ./ShellScripts/sysinfo.sh
-    ./ShellScripts/backup.sh "$HOME/DeveloperPortfolio"
+From the repository root:
+
+```bash
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh "$HOME/DeveloperPortfolio"
+```
+
+The backup script creates a timestamped compressed archive and records its result in a log.
 
 ## API data
 
-- GitHub public profile: [satyammalik2005](https://github.com/satyammalik2005)
+- GitHub public profile: https://github.com/satyammalik2005
 - GitHub API response: [API/github_profile.json](API/github_profile.json)
 - JSONPlaceholder sample posts: [API/sample_posts.json](API/sample_posts.json)
+- API notes and summary: [API/api_summary.md](API/api_summary.md)
 
 ## Professional profiles
 
 - GitHub: https://github.com/satyammalik2005
 - LinkedIn: https://www.linkedin.com/in/satyam-malik-70a113436/
-
-## Website
-
-The portfolio website source is [index.html](index.html). Once GitHub Pages is enabled for the main branch and root folder, it should be available at:
-
-https://satyammalik2005.github.io/DeveloperPortfolio
-
-## Academic integrity and evidence
-
-System outputs and API JSON are collected from the working environment. Screenshots should be captured from the actual GitHub, LinkedIn, and terminal sessions; no simulated profile screenshots are included.
 
 ## Screenshot evidence
 
@@ -46,6 +49,8 @@ System outputs and API JSON are collected from the working environment. Screensh
 - [GitHub profile capture](Screenshots/github_profile.png)
 - [LinkedIn profile capture](Screenshots/linkedin_profile.png)
 
-These are genuine captures from the workstation. Refresh the profile captures after completing the remaining profile settings and LinkedIn project entry.
+The screenshots are supporting snapshots from the development and profile setup process. Profile details may change after these captures were taken.
 
-LinkedIn project description prepared for the profile editor: [Portfolio/linkedin_project_entry.md](Portfolio/linkedin_project_entry.md).
+## Academic and project scope
+
+This repository presents practical coursework and learning evidence from a beginner-level BCA AI & Data Science programme. The documentation describes the work represented by the included files; scripts can be run locally to inspect their output. The [LinkedIn project description](Portfolio/linkedin_project_entry.md) is included as a prepared profile entry.
