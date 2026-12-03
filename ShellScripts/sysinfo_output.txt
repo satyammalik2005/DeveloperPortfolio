@@ -1,0 +1,20 @@
+============================================================
+SYSTEM INFORMATION REPORT | Satyam Malik | Roll No: 2601060204
+Generated: 2026-12-03 11:23:00 UTC
+============================================================
+
+CPU
+Model: AMD Ryzen 5 5500U with Radeon Graphics
+Physical cores: 6
+
+MEMORY
+Total: 1.5Gi
+Used: 512Mi
+
+TOP 3 PROCESSES BY CPU
+    PID COMMAND         %CPU
+    346 systemd         23.8
+    202 unattended-upgr 19.3
+    151 snapd           17.5
+
+Report generated successfully.
