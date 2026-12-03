@@ -1,67 +1,41 @@
-# Developer Portfolio
+# Developer Ecosystem Portfolio
 
-This repository contains my work and learning progress as I develop my skills in Linux, Bash scripting, Python, APIs, Git, and software development.
+**Satyam Malik** · BCA Artificial Intelligence & Data Science · K.R. Mangalam University · 2026–2029
 
-## Project Structure
+This public repository documents my first-semester developer learning journey and capstone evidence across Linux, Bash automation, APIs, Git/GitHub, and career planning.
 
-- API - Python API request project and JSON response
-- Linux - Linux commands and system information
-- Portfolio - Learning roadmap, LinkedIn profile, and resume
-- ShellScripts - Bash system information and file counting scripts
-- Screenshots - Project screenshots
+## Portfolio sections
 
-## Linux
+| Section | Evidence |
+|---|---|
+| [Q1 — Linux](Linux/system_profile.md) | Workstation profile, Linux command output, binary conversions |
+| [Q2 — Shell Scripts](ShellScripts/) | Executable system report and folder backup automation |
+| [Q3 — API](API/api_summary.md) | GitHub and JSONPlaceholder responses, API explanation |
+| [Q4 — Portfolio](Portfolio/) | Resume and semester-wise learning roadmap |
+| [Screenshots](Screenshots/) | Supporting evidence captured during practical demonstrations |
 
-The Linux folder contains useful Linux commands and system information collected from my WSL2 environment.
+## Run the scripts
 
-## Shell Scripts
+    ./ShellScripts/sysinfo.sh
+    ./ShellScripts/backup.sh "$HOME/DeveloperPortfolio"
 
-The ShellScripts folder contains:
+## API data
 
-- system_info.sh - Displays system information.
-- file_count.sh - Counts files in the current directory.
+- GitHub public profile: [satyammalik2005](https://github.com/satyammalik2005)
+- GitHub API response: [API/github_profile.json](API/github_profile.json)
+- JSONPlaceholder sample posts: [API/sample_posts.json](API/sample_posts.json)
 
-## API
+## Professional profiles
 
-The API folder contains a Python program that makes an HTTP GET request to JSONPlaceholder and saves the response as JSON.
+- GitHub: https://github.com/satyammalik2005
+- LinkedIn: https://www.linkedin.com/in/satyam-malik-70a113436/
 
-## Portfolio
+## Website
 
-The Portfolio folder contains:
+The portfolio website source is [index.html](index.html). Once GitHub Pages is enabled for the main branch and root folder, it should be available at:
 
-- My learning roadmap
-- LinkedIn profile screenshot
-- Resume
+https://satyammalik2005.github.io/DeveloperPortfolio
 
-## Technologies
+## Academic integrity and evidence
 
-- Linux / WSL2
-- Bash
-- Python
-- REST APIs
-- JSON
-- Git
-- GitHub
-- Visual Studio Code
-
-## Running the Projects
-
-System information:
-
-./ShellScripts/system_info.sh
-
-File counter:
-
-./ShellScripts/file_count.sh
-
-API request:
-
-python3 API/api_request.py
-
-## Learning Roadmap
-
-My learning roadmap covers Linux, shell scripting, Python, APIs, Git/GitHub, and further software development skills.
-
-## Goal
-
-The goal of this portfolio is to document my technical learning journey and demonstrate practical development skills through small projects and experiments.
+System outputs and API JSON are collected from the working environment. Screenshots should be captured from the actual GitHub, LinkedIn, and terminal sessions; no simulated profile screenshots are included.
