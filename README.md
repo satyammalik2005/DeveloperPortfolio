@@ -47,3 +47,5 @@ System outputs and API JSON are collected from the working environment. Screensh
 - [LinkedIn profile capture](Screenshots/linkedin_profile.png)
 
 These are genuine captures from the workstation. Refresh the profile captures after completing the remaining profile settings and LinkedIn project entry.
+
+LinkedIn project description prepared for the profile editor: [Portfolio/linkedin_project_entry.md](Portfolio/linkedin_project_entry.md).
